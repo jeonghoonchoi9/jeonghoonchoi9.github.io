@@ -1,0 +1,227 @@
+{
+  "version": "2.0",
+  "updated": "2026-12-12",
+  "owner": "Jeonghoon Choi (최정훈)",
+  "notes": "English titles are editorial translations. Publication types reflect source metadata, not a claim of peer review. Related publications are separate records, not necessarily independent studies. Technical bulletin dates omitted until independently verified; links go to the publisher's issue index.",
+  "records": [
+    {
+      "id": "ksre-2021-faa",
+      "date": "2021-12",
+      "type": "society-magazine",
+      "title_en": "Review of Revisions to the FAA Airport Pavement Design Manual (AC 150/5320-6G)",
+      "title_ko": "미연방항공청(FAA) 최신 공항포장설계매뉴얼 (FAA AC150/5320-6G) 개정내용 분석",
+      "authors_ko": [
+        "최정훈",
+        "김종명"
+      ],
+      "author_role": "First author",
+      "publication": "한국도로학회지",
+      "issue": "Vol. 23, No. 4, pp. 80–86",
+      "url": "https://db.koreascholar.com/Article/Detail/411397",
+      "topic": "Airport pavement design"
+    },
+    {
+      "id": "ksre-2021-remote-conf",
+      "date": "2021-10",
+      "type": "conference-abstract",
+      "title_en": "Remote Design during the COVID-19 Pandemic",
+      "title_ko": "코로나시대 비대면 설계",
+      "authors_ko": [
+        "황동욱",
+        "최정훈",
+        "이수현"
+      ],
+      "author_role": "Co-author",
+      "publication": "한국도로학회 학술대회 발표논문 초록집",
+      "issue": "22nd annual conference, p. 56",
+      "url": "https://db.koreascholar.com/Article/Detail/411253",
+      "topic": "Digital collaboration",
+      "related_group": "remote-design"
+    },
+    {
+      "id": "ksre-2021-remote-mag",
+      "date": "2021-06",
+      "type": "society-magazine",
+      "title_en": "Remote Design during the COVID-19 Pandemic",
+      "title_ko": "코로나시대 비대면 설계",
+      "authors_ko": [
+        "황동욱",
+        "최정훈"
+      ],
+      "author_role": "Co-author",
+      "publication": "한국도로학회지",
+      "issue": "Vol. 23, No. 2, pp. 59–63",
+      "url": "https://db.koreascholar.com/Article/Detail/408364",
+      "topic": "Digital collaboration",
+      "related_group": "remote-design"
+    },
+    {
+      "id": "ksre-2019-joints",
+      "date": "2019-09",
+      "type": "conference-abstract",
+      "title_en": "Applicability of Expansion Joints in Airport Cement Concrete Pavements",
+      "title_ko": "공항 시멘트콘크리트포장 팽창줄눈 적용성 고찰",
+      "authors_ko": [
+        "최정훈",
+        "유승권"
+      ],
+      "author_role": "First author",
+      "publication": "한국도로학회 학술대회 발표논문 초록집",
+      "issue": "2019 conference, p. 14",
+      "url": "https://db.koreascholar.com/Article/Detail/380576",
+      "topic": "Airport pavement design"
+    },
+    {
+      "id": "ksre-2019-drone",
+      "date": "2019-06",
+      "type": "society-magazine",
+      "title_en": "Airport Drone Surveying: Applications at Three Airports in Bangladesh",
+      "title_ko": "공항 드론측량 개요 (방글라데시 3개공항사업 적용사례)",
+      "authors_ko": [
+        "최정훈",
+        "이지웅",
+        "황동욱"
+      ],
+      "author_role": "First author",
+      "publication": "한국도로학회지",
+      "issue": "Vol. 21, No. 2, pp. 45–52",
+      "url": "https://db.koreascholar.com/Article/Detail/373069",
+      "topic": "Drone surveying",
+      "related_group": "drone-survey"
+    },
+    {
+      "id": "ksre-2017-strength",
+      "date": "2017-10",
+      "type": "conference-abstract",
+      "title_en": "Recent Revisions to Airport Pavement Strength Determination Criteria and Their Application",
+      "title_ko": "최신 공항포장 강도 결정 기준 개정 현황 및 적용방안",
+      "authors_ko": [
+        "유승권",
+        "최정훈"
+      ],
+      "author_role": "Co-author",
+      "publication": "한국도로학회 학술대회 발표논문 초록집",
+      "issue": "19th annual conference, p. 24",
+      "url": "https://db.koreascholar.com/Article/Detail/334866",
+      "topic": "Airport pavement design"
+    },
+    {
+      "id": "ksre-2017-faa",
+      "date": "2017",
+      "type": "society-magazine",
+      "title_en": "Analysis of Revisions to the FAA Airport Pavement Design Method",
+      "title_ko": "FAA의 공항포장설계법 개정내용 분석",
+      "authors_ko": [
+        "유승권",
+        "최정훈"
+      ],
+      "author_role": "Co-author",
+      "publication": "도로 : 도로학회지",
+      "issue": "Vol. 19, No. 3, pp. 70–77",
+      "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE09962632",
+      "topic": "Airport pavement design",
+      "related_group": "faa-design"
+    },
+    {
+      "id": "yooshin-26-bim",
+      "date": null,
+      "type": "technical-bulletin",
+      "title_en": "Efficient Airport Design Using Building Information Modeling (BIM)",
+      "title_ko": "BIM(Building Informatin Modeling)을 이용한 효율적 공항설계 고찰",
+      "authors_ko": [
+        "오기석",
+        "이지웅",
+        "최정훈",
+        "황동욱"
+      ],
+      "author_role": "Co-author",
+      "publication": "유신기술회보",
+      "issue": "Issue 26",
+      "url": "https://www.yooshin.com/about/what_drives_us/technical_bulletin",
+      "topic": "BIM & digital delivery"
+    },
+    {
+      "id": "yooshin-25-drone",
+      "date": null,
+      "type": "technical-bulletin",
+      "title_en": "Overview and Applications of Drone Surveying",
+      "title_ko": "드론측량의 개요 및 활용",
+      "authors_ko": [
+        "이지웅",
+        "황동욱",
+        "최정훈"
+      ],
+      "author_role": "Co-author",
+      "publication": "유신기술회보",
+      "issue": "Issue 25",
+      "url": "https://www.yooshin.com/about/what_drives_us/technical_bulletin",
+      "topic": "Drone surveying",
+      "related_group": "drone-survey"
+    },
+    {
+      "id": "yooshin-24-faa",
+      "date": null,
+      "type": "technical-bulletin",
+      "title_en": "Review of Revisions to the FAA Airport Pavement Design Method",
+      "title_ko": "FAA공항포장설계법 개정내용 검토",
+      "authors_ko": [
+        "유승권",
+        "최정훈"
+      ],
+      "author_role": "Co-author",
+      "publication": "유신기술회보",
+      "issue": "Issue 24",
+      "url": "https://www.yooshin.com/about/what_drives_us/technical_bulletin",
+      "topic": "Airport pavement design",
+      "related_group": "faa-design"
+    },
+    {
+      "id": "yooshin-23-gwangju",
+      "date": null,
+      "type": "technical-bulletin",
+      "title_en": "Maintenance and Rehabilitation Design for Aging Concrete Pavements at Gwangju Airfield",
+      "title_ko": "광주비행장 콘크리트포장 노후화에 따른 유지 보수방안 및 재포장 설계 사례",
+      "authors_ko": [
+        "최정훈",
+        "윤한주"
+      ],
+      "author_role": "First author",
+      "publication": "유신기술회보",
+      "issue": "Issue 23",
+      "url": "https://www.yooshin.com/about/what_drives_us/technical_bulletin",
+      "topic": "Pavement rehabilitation"
+    },
+    {
+      "id": "yooshin-22-joints",
+      "date": null,
+      "type": "technical-bulletin",
+      "title_en": "Development of an Airport Concrete Pavement Discontinuity System Considering Environmental Loads",
+      "title_ko": "환경하중을 고려한 공항 콘크리트포장 불연속면 시스템 개발 연구",
+      "authors_ko": [
+        "최정훈",
+        "유승권"
+      ],
+      "author_role": "First author",
+      "publication": "유신기술회보",
+      "issue": "Issue 22",
+      "url": "https://www.yooshin.com/about/what_drives_us/technical_bulletin",
+      "topic": "Airport pavement design"
+    },
+    {
+      "id": "yooshin-21-strategy",
+      "date": null,
+      "type": "technical-bulletin",
+      "title_en": "Strategies for Entering International Airport Markets",
+      "title_ko": "해외공항사업 진출전략",
+      "authors_ko": [
+        "유승권",
+        "최정훈"
+      ],
+      "author_role": "Co-author",
+      "publication": "유신기술회보",
+      "issue": "Issue 21",
+      "url": "https://www.yooshin.com/about/what_drives_us/technical_bulletin",
+      "topic": "Global airport development"
+    }
+  ]
+}
